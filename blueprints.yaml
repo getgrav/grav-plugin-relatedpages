@@ -1,7 +1,7 @@
 name: Related Pages
 slug: relatedpages
 type: plugin
-version: 1.2.8
+version: 1.2.9
 description: "A highly sophisticated and configurable plugin that calculates related pages in relation to the current page."
 icon: newspaper-o
 author:
@@ -59,6 +59,17 @@ form:
         0: PLUGIN_ADMIN.DISABLED
       validate:
         type: bool
+
+    score_threshold:
+      type: text
+      size: x-small
+      label: PLUGIN_REL_PAGES.SCORE_THRESHOLD
+      help: PLUGIN_REL_PAGES.SCORE_THRESHOLD_HELP
+      default: 20
+      validate:
+        type: int
+        min: 0
+        max: 100
 
     filter.items:
       type: multilevel
